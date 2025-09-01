@@ -1,0 +1,39 @@
+.nav_bar{
+    display: flex;
+    
+    justify-content: space-around;
+}
+
+.left_links{
+    display: flex;
+}
+
+.left_links a,
+.right_links a{
+    display: flex;
+    width: 400px;
+    justify-content: space-between;
+}
+
+.left_links a,
+.right_links a{
+    color: black;
+    font-size: 70px;
+    text-decoration: none;
+}
+
+.right_links{
+    display: flex;
+}
+
+.navbar img{
+    height: 80px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap; /* This allows items to go to the next line */
+    justify-content: center; /* Optional: centers wrapped items */
+    gap: 30px; /* Optional: spacing between items */
+    padding: 20px;
+}
